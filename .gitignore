@@ -1,0 +1,54 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS / Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+
+# Cache files
+.cache/
+*.cache
+
+# -----------------------
+# Environment Variables
+# -----------------------
+.env
+.env.local
+.env.*.local
+
+# -----------------------
+# FAISS / Vector DB
+# -----------------------
+*.faiss
+*.npy
+*.index
+faiss_index/
+bom_faiss_db/
+
+# -----------------------
+# Other sensitive files
+# -----------------------
+credentials.json
+api_keys.json
